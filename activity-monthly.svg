@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Monthly contribution activity for eliaselp</title>
+  <desc id="chart-desc">Stacked monthly bars from 2025-01 to 2027-01: public contributions and private commits.</desc>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .axis, .month, .year, .legend { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .axis { font-size: 10px; fill: #57606a; }
+    .month { font-size: 9px; fill: #8c959f; }
+    .year { font-size: 12px; fill: #1f2328; font-weight: 600; }
+    .legend { font-size: 10px; fill: #57606a; }
+    .title { font-size: 18px; fill: #1f2328; font-weight: 700; }
+    .subtitle { font-size: 11px; fill: #57606a; }
+    .total { font-size: 14px; fill: #1f2328; font-weight: 600; }
+    .total-private { font-size: 11px; fill: #0969da; }
+    .bar { transform-box: fill-box; transform-origin: bottom; animation: grow .8s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <text x="64" y="32" class="title">Monthly contribution activity</text>
+  <text x="64" y="52" class="subtitle">Monthly totals · 2025–2027 · public contributions + private commits</text>
+  <text x="1072" y="32" text-anchor="end" class="total">456 total</text>
+  <text x="1072" y="52" text-anchor="end" class="total-private">132 private commits</text>
+  <rect x="812" y="62" width="10" height="10" rx="2" fill="#2da44e"/>
+<text x="828" y="71" class="legend">Public contributions</text>
+<rect x="958" y="62" width="10" height="10" rx="2" fill="#0969da"/>
+<text x="974" y="71" class="legend">Private commits</text>
+  <line x1="64" y1="316.00" x2="1072" y2="316.00" stroke="#d8dee4" stroke-width="1" stroke-dasharray="0 0"/>
+<text x="54" y="319.50" text-anchor="end" class="axis">0</text>
+<line x1="64" y1="260.00" x2="1072" y2="260.00" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="54" y="263.50" text-anchor="end" class="axis">25</text>
+<line x1="64" y1="204.00" x2="1072" y2="204.00" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="54" y="207.50" text-anchor="end" class="axis">50</text>
+<line x1="64" y1="148.00" x2="1072" y2="148.00" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="54" y="151.50" text-anchor="end" class="axis">75</text>
+<line x1="64" y1="92.00" x2="1072" y2="92.00" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="54" y="95.50" text-anchor="end" class="axis">100</text>
+  <line x1="547.84" y1="86" x2="547.84" y2="322" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="1031.68" y1="86" x2="1031.68" y2="322" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+  <g class="bar" style="animation-delay:0.000s">
+<title>jan 2025: 4 public, 0 private</title>
+<rect x="75.16" y="307.04" width="18.00" height="8.96" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.012s">
+<title>feb 2025: 4 public, 0 private</title>
+<rect x="115.48" y="307.04" width="18.00" height="8.96" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.024s">
+<title>mar 2025: 0 public, 0 private</title>
+</g>
+<g class="bar" style="animation-delay:0.036s">
+<title>apr 2025: 16 public, 0 private</title>
+<rect x="196.12" y="280.16" width="18.00" height="35.84" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.048s">
+<title>may 2025: 31 public, 0 private</title>
+<rect x="236.44" y="246.56" width="18.00" height="69.44" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.060s">
+<title>jun 2025: 12 public, 0 private</title>
+<rect x="276.76" y="289.12" width="18.00" height="26.88" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.072s">
+<title>jul 2025: 8 public, 0 private</title>
+<rect x="317.08" y="298.08" width="18.00" height="17.92" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.084s">
+<title>aug 2025: 5 public, 0 private</title>
+<rect x="357.40" y="304.80" width="18.00" height="11.20" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.096s">
+<title>sep 2025: 0 public, 0 private</title>
+</g>
+<g class="bar" style="animation-delay:0.108s">
+<title>oct 2025: 11 public, 0 private</title>
+<rect x="438.04" y="291.36" width="18.00" height="24.64" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.120s">
+<title>nov 2025: 0 public, 0 private</title>
+</g>
+<g class="bar" style="animation-delay:0.132s">
+<title>dec 2025: 0 public, 41 private</title>
+<rect x="518.68" y="224.16" width="18.00" height="91.84" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.144s">
+<title>jan 2026: 10 public, 43 private</title>
+<rect x="559.00" y="293.60" width="18.00" height="22.40" rx="2" fill="#2da44e"/>
+<rect x="559.00" y="197.28" width="18.00" height="96.32" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.156s">
+<title>feb 2026: 90 public, 4 private</title>
+<rect x="599.32" y="114.40" width="18.00" height="201.60" rx="2" fill="#2da44e"/>
+<rect x="599.32" y="105.44" width="18.00" height="8.96" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.168s">
+<title>mar 2026: 24 public, 0 private</title>
+<rect x="639.64" y="262.24" width="18.00" height="53.76" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.180s">
+<title>apr 2026: 0 public, 8 private</title>
+<rect x="679.96" y="298.08" width="18.00" height="17.92" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.192s">
+<title>may 2026: 0 public, 4 private</title>
+<rect x="720.28" y="307.04" width="18.00" height="8.96" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.204s">
+<title>jun 2026: 0 public, 1 private</title>
+<rect x="760.60" y="313.76" width="18.00" height="2.24" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.216s">
+<title>jul 2026: 0 public, 0 private</title>
+</g>
+<g class="bar" style="animation-delay:0.228s">
+<title>aug 2026: 0 public, 0 private</title>
+</g>
+<g class="bar" style="animation-delay:0.240s">
+<title>sep 2026: 13 public, 0 private</title>
+<rect x="881.56" y="286.88" width="18.00" height="29.12" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.252s">
+<title>oct 2026: 27 public, 0 private</title>
+<rect x="921.88" y="255.52" width="18.00" height="60.48" rx="2" fill="#2da44e"/>
+</g>
+<g class="bar" style="animation-delay:0.264s">
+<title>nov 2026: 32 public, 1 private</title>
+<rect x="962.20" y="244.32" width="18.00" height="71.68" rx="2" fill="#2da44e"/>
+<rect x="962.20" y="242.08" width="18.00" height="2.24" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.276s">
+<title>dec 2026: 37 public, 30 private</title>
+<rect x="1002.52" y="233.12" width="18.00" height="82.88" rx="2" fill="#2da44e"/>
+<rect x="1002.52" y="165.92" width="18.00" height="67.20" rx="2" fill="#0969da"/>
+</g>
+<g class="bar" style="animation-delay:0.288s">
+<title>jan 2027: 0 public, 0 private</title>
+</g>
+  <text x="84.16" y="334" text-anchor="middle" class="month">J</text>
+<text x="124.48" y="334" text-anchor="middle" class="month">F</text>
+<text x="164.80" y="334" text-anchor="middle" class="month">M</text>
+<text x="205.12" y="334" text-anchor="middle" class="month">A</text>
+<text x="245.44" y="334" text-anchor="middle" class="month">M</text>
+<text x="285.76" y="334" text-anchor="middle" class="month">J</text>
+<text x="326.08" y="334" text-anchor="middle" class="month">J</text>
+<text x="366.40" y="334" text-anchor="middle" class="month">A</text>
+<text x="406.72" y="334" text-anchor="middle" class="month">S</text>
+<text x="447.04" y="334" text-anchor="middle" class="month">O</text>
+<text x="487.36" y="334" text-anchor="middle" class="month">N</text>
+<text x="527.68" y="334" text-anchor="middle" class="month">D</text>
+<text x="568.00" y="334" text-anchor="middle" class="month">J</text>
+<text x="608.32" y="334" text-anchor="middle" class="month">F</text>
+<text x="648.64" y="334" text-anchor="middle" class="month">M</text>
+<text x="688.96" y="334" text-anchor="middle" class="month">A</text>
+<text x="729.28" y="334" text-anchor="middle" class="month">M</text>
+<text x="769.60" y="334" text-anchor="middle" class="month">J</text>
+<text x="809.92" y="334" text-anchor="middle" class="month">J</text>
+<text x="850.24" y="334" text-anchor="middle" class="month">A</text>
+<text x="890.56" y="334" text-anchor="middle" class="month">S</text>
+<text x="930.88" y="334" text-anchor="middle" class="month">O</text>
+<text x="971.20" y="334" text-anchor="middle" class="month">N</text>
+<text x="1011.52" y="334" text-anchor="middle" class="month">D</text>
+<text x="1051.84" y="334" text-anchor="middle" class="month">J</text>
+  <text x="305.92" y="354" text-anchor="middle" class="year">2025</text>
+<text x="789.76" y="354" text-anchor="middle" class="year">2026</text>
+<text x="1051.84" y="354" text-anchor="middle" class="year">2027</text>
+</svg>
